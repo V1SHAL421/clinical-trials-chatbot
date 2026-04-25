@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-anthropic
+langchain-core
+requests
+tabulate
+python-dotenv
+pydantic
+pandas
